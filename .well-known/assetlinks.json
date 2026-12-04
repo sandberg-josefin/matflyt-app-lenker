@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.matflyt.app",
+      "sha256_cert_fingerprints": [
+        "0B:A2:3E:1C:76:D3:2A:AE:6D:F0:80:51:2C:F6:D5:E9:B0:EF:CD:ED:88:AA:D9:07:8B:B5:12:87:C2:A9:7E:37"
+      ]
+    }
+  }
+]

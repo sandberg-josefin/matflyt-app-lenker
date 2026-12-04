@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>matflyt</title>
+<script>
+(function () {
+  var sti = location.pathname.replace(/\/+$/, "");
+  if (sti === "" || sti === "/index.html" || sti === "/404.html") sti = "/no/last-ned";
+  location.replace("https://matflyt.com" + sti + location.search + location.hash);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=https://matflyt.com/no/last-ned"></noscript>
+</head>
+<body>
+<p><a href="https://matflyt.com/no/last-ned">Last ned matflyt</a></p>
+</body>
+</html>
